@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Trust Go Rent A Car - A reliable two-way marketplace for renting premium cars and registering your vehicles.">
+    <title>Trust Go Rent A Car | Premium Car Rental</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <span class="gold-text">Trust Go</span> Rent A Car
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#rent-car">Rent a Car</a></li>
+                    <li><a href="#register-car">List Your Car</a></li>
+                    <li><a href="#trust">Why Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="https://wa.me/923336204716" target="_blank" class="btn btn-primary"><i class="fab fa-whatsapp"></i>
+                Chat Now</a>
+            <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Experience the Drive of Trust.</h1>
+            <p>Your premium two-way marketplace to rent the perfect car or earn by listing your own vehicle.</p>
+            <div class="hero-buttons">
+                <a href="#rent-car" class="btn btn-primary btn-large">Book a Ride</a>
+                <a href="#register-car" class="btn btn-secondary btn-large">Become a Partner</a>
+            </div>
+        </div>
+        <!-- Customer Booking Form overlaying the hero -->
+        <div class="booking-wrapper container" id="rent-car">
+            <div class="booking-card glassmorphism">
+                <h3><i class="fas fa-car-side"></i> Quick Booking</h3>
+                <form id="bookingForm" class="booking-form">
+                    <div class="input-group">
+                        <label>Pick-up Location</label>
+                        <input type="text" placeholder="City, Airport, or Address" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Drop-off Location</label>
+                        <input type="text" placeholder="Same as or new location" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Pick-up Date & Time</label>
+                        <input type="datetime-local" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Car Type</label>
+                        <select required>
+                            <option value="">Select Preferred Car</option>
+                            <option value="sedan">Sedan (e.g., Corolla, Civic)</option>
+                            <option value="suv">SUV (e.g., Fortuner, Sportage)</option>
+                            <option value="hatchback">Hatchback (e.g., Cultus, Swift)</option>
+                            <option value="luxury">Luxury (e.g., Mercedes, Audi)</option>
+                        </select>
+                    </div>
+                    <div class="input-group submit-group">
+                        <button type="submit" class="btn btn-gold w-100">Find Cars Now</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Reliability Section -->
+    <section class="trust-section" id="trust">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Why Choose <span class="gold-text">Trust Go</span>?</h2>
+                <p>We bridge the gap between reliable car owners and verified renters.</p>
+            </div>
+            <div class="trust-grid">
+                <div class="trust-card">
+                    <div class="icon-circle"><i class="fas fa-id-card"></i></div>
+                    <h3>Verified Drivers</h3>
+                    <p>Every driver on our platform goes through a strict background check.</p>
+                </div>
+                <div class="trust-card">
+                    <div class="icon-circle"><i class="fas fa-headset"></i></div>
+                    <h3>24/7 Support</h3>
+                    <p>Our dedicated helpline is always active. Get support whenever you need it.</p>
+                </div>
+                <div class="trust-card">
+                    <div class="icon-circle"><i class="fas fa-broom"></i></div>
+                    <h3>Clean & Maintained Cars</h3>
+                    <p>We ensure all listed vehicles meet top-tier maintenance & hygiene standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vendor/Partner Section -->
+    <section class="partner-section" id="register-car">
+        <div class="container partner-container">
+            <div class="partner-content">
+                <h2>Turn Your Car Into an <span class="gold-text">Earning Asset</span>.</h2>
+                <p>Join our Network as a Vendor. List your car with Trust Go and reach thousands of verified customers
+                    across the city.</p>
+                <ul class="partner-benefits">
+                    <li><i class="fas fa-check-circle"></i> Set your own expected rent and availability.</li>
+                    <li><i class="fas fa-check-circle"></i> Complete transparency and secure payments.</li>
+                    <li><i class="fas fa-check-circle"></i> Connect directly with our trusted network.</li>
+                </ul>
+            </div>
+            <div class="partner-form-card glassmorphism-dark">
+                <h3>Register Your Car</h3>
+                <form id="vendorForm">
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label>Car Model & Year</label>
+                            <input type="text" placeholder="e.g., Toyota Corolla 2024" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Condition</label>
+                            <select required>
+                                <option value="excellent">Excellent</option>
+                                <option value="good">Good</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label>Availability</label>
+                            <input type="text" placeholder="e.g., Weekends, Every Monday" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Expected Rent (Per Day)</label>
+                            <input type="number" placeholder="PKR" required>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label>Owner Details</label>
+                        <input type="text" placeholder="Name, Contact Number & City" required>
+                    </div>
+                    <button type="submit" class="btn btn-gold w-100">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <h2>Trust Go Rent A Car</h2>
+                <p>The smartest two-way marketplace for renting and listing cars. Reliable, fast, and transparent.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#rent-car">Book a Car</a></li>
+                    <li><a href="#register-car">List Your Car</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/923336204716" target="_blank">0333 6204716</a>
+                </p>
+                <p><i class="fas fa-envelope"></i> <a href="mailto:info@trustco.network">info@trustco.network</a></p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Trust Go Rent A Car. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
